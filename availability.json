@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T17:13:28.786488-08:00",
-  "tier": "near",
+  "updated_at": "2026-12-15T20:31:51.779863-08:00",
+  "tier": "full",
   "venue_timezone": "America/Los_Angeles",
   "capacity": 65,
   "performances": [
@@ -133,7 +133,7 @@
     {
       "date": "2027-01-07",
       "time": "19:00",
-      "open": 50,
+      "open": 48,
       "state": "on_sale",
       "url": "https://tickets.themagiciansstudy.com/event/the-magicians-study---700-pm-01-07-2027-1900/tickets/seg?e=wZd"
     },
@@ -161,7 +161,7 @@
     {
       "date": "2027-01-09",
       "time": "19:00",
-      "open": 50,
+      "open": 46,
       "state": "on_sale",
       "url": "https://tickets.themagiciansstudy.com/event/the-magicians-study---700-pm-01-09-2027-1900/tickets/seg?e=wZd"
     },
@@ -280,7 +280,7 @@
     {
       "date": "2027-01-29",
       "time": "21:30",
-      "open": 48,
+      "open": 46,
       "state": "on_sale",
       "url": "https://tickets.themagiciansstudy.com/event/the-magicians-study---930-pm-01-29-2027-2130/tickets/seg?e=wZd"
     },
