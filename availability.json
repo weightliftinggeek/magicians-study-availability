@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T23:00:56.061558-08:00",
-  "tier": "full",
+  "updated_at": "2026-12-15T17:13:28.786488-08:00",
+  "tier": "near",
   "venue_timezone": "America/Los_Angeles",
   "capacity": 65,
   "performances": [
@@ -14,7 +14,7 @@
     {
       "date": "2026-12-17",
       "time": "21:30",
-      "open": 20,
+      "open": 16,
       "state": "on_sale",
       "url": "https://tickets.themagiciansstudy.com/event/the-magicians-study-12-17-2026-2130/tickets/seg?e=wZd"
     },
@@ -56,7 +56,7 @@
     {
       "date": "2026-12-20",
       "time": "21:30",
-      "open": 26,
+      "open": 24,
       "state": "on_sale",
       "url": "https://tickets.themagiciansstudy.com/event/the-magicians-study-12-20-2026-2130/tickets/seg?e=wZd"
     },
@@ -98,7 +98,7 @@
     {
       "date": "2026-12-27",
       "time": "21:30",
-      "open": 30,
+      "open": 28,
       "state": "on_sale",
       "url": "https://tickets.themagiciansstudy.com/event/the-magicians-study-12-27-2026-2130/tickets/seg?e=wZd"
     },
