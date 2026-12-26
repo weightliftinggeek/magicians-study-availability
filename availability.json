@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T02:01:31.737002-08:00",
-  "tier": "near",
+  "updated_at": "2026-12-26T07:53:26.883575-08:00",
+  "tier": "full",
   "venue_timezone": "America/Los_Angeles",
   "capacity": 65,
   "performances": [
@@ -105,7 +105,7 @@
     {
       "date": "2027-01-10",
       "time": "19:00",
-      "open": 20,
+      "open": 18,
       "state": "on_sale",
       "url": "https://tickets.themagiciansstudy.com/event/the-magicians-study---700-pm-01-10-2027-1900/tickets/seg?e=wZd"
     },
