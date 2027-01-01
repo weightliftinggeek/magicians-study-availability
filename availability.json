@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T09:44:12.194834-08:00",
-  "tier": "full",
+  "updated_at": "2027-01-01T15:40:06.652012-08:00",
+  "tier": "near",
   "venue_timezone": "America/Los_Angeles",
   "capacity": 65,
   "performances": [
@@ -14,8 +14,8 @@
     {
       "date": "2027-01-02",
       "time": "21:30",
-      "open": 2,
-      "state": "on_sale",
+      "open": 0,
+      "state": "sold_out",
       "url": "https://tickets.themagiciansstudy.com/event/the-magicians-study-930-pm-01-02-2027-2130/tickets/seg?e=wZd"
     },
     {
@@ -42,7 +42,7 @@
     {
       "date": "2027-01-07",
       "time": "21:30",
-      "open": 20,
+      "open": 22,
       "state": "on_sale",
       "url": "https://tickets.themagiciansstudy.com/event/the-magicians-study-930-pm-01-07-2027-2130/tickets/seg?e=wZd"
     },
@@ -70,7 +70,7 @@
     {
       "date": "2027-01-09",
       "time": "21:30",
-      "open": 28,
+      "open": 26,
       "state": "on_sale",
       "url": "https://tickets.themagiciansstudy.com/event/the-magicians-study-930-pm-01-09-2027-2130/tickets/seg?e=wZd"
     },
@@ -98,7 +98,7 @@
     {
       "date": "2027-01-14",
       "time": "21:30",
-      "open": 52,
+      "open": 50,
       "state": "on_sale",
       "url": "https://tickets.themagiciansstudy.com/event/the-magician-the-micians-study---930-pm-01-14-2027-2130/tickets/seg?e=wZd"
     },
@@ -112,7 +112,7 @@
     {
       "date": "2027-01-15",
       "time": "21:30",
-      "open": 41,
+      "open": 39,
       "state": "on_sale",
       "url": "https://tickets.themagiciansstudy.com/event/the-magicians-study-930-pm-01-15-2027-2130/tickets/seg?e=wZd"
     },
